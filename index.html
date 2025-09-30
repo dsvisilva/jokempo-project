@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Jokempo</title>
+</head>
+
+    <body>
+
+        <div id="container">
+
+            <p>Computador: <span id="computer">0</span></p>
+            <p>Você: <span id="human">0</span></p>
+
+                    <button id="pedra" onclick="playHuman('rock')">🪨</button>
+                    <button id="papel" onclick="playHuman('paper')">🗒️</button>
+                    <button id="tesoura" onclick="playHuman('scissors')">✂</button>
+
+            <p id="human-result"></p>
+            <p id="computer-result"></p>
+            <p id="result"></p>
+
+        </div>
+        
+    </body>
+
+    <script src="script.js"></script>
+
+</html>
